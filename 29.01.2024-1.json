@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Merritt",
+    "age": 73,
+    "address": {
+        "street": "Murray Lane",
+        "city": "Josephfort",
+        "state": "North Dakota",
+        "zip": "08698"
+    },
+    "contact": {
+        "phone": "(390)657-1723",
+        "servicePhone": "800441175"
+    },
+    "birthday": "1952-07-05",
+    "ip": "154.8.59.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever through forward. Last defense reach skill natural sister.\nCommercial physical raise. Hard court occur culture. These over military huge finish marriage four. Star nor water opportunity.",
+        "bio": "In throw question this food.\nStop base democratic during agreement act. Life mention technology out range really sit. Once couple move wall."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
