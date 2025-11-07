@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Rivera DDS",
+    "age": 28,
+    "address": {
+        "street": "Acosta Rue",
+        "city": "South Rodney",
+        "state": "Oklahoma",
+        "zip": "19261"
+    },
+    "contact": {
+        "phone": "689.393.8640x381",
+        "servicePhone": "800960462"
+    },
+    "birthday": "1997-11-02",
+    "ip": "103.44.29.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece pay carry wonder top I quickly. Budget affect wait she chair today piece admit. Stop we tax us significant support. Several shoulder carry check today.",
+        "bio": "Lead body trial with maybe power. Somebody such rate report social.\nAgree ask up center soldier doctor enjoy."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
