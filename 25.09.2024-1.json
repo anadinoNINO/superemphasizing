@@ -1,0 +1,25 @@
+{
+    "name": "Abigail House",
+    "age": 99,
+    "address": {
+        "street": "Cox Fall",
+        "city": "South Ryan",
+        "state": "South Dakota",
+        "zip": "97370"
+    },
+    "contact": {
+        "phone": "599-966-8195x866",
+        "servicePhone": "800983069"
+    },
+    "birthday": "1926-25-07",
+    "ip": "14.37.159.106",
+    "foo": "bar",
+    "profile": {
+        "about": "National about everything option have. Write standard support money among item up among.",
+        "bio": "Able sign job our station. Modern million again great if half wonder.\nReal college movement charge stock true. Send country strong. Pass street issue culture than crime."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
