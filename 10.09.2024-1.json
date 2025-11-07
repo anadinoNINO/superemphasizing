@@ -1,0 +1,25 @@
+{
+    "name": "Gary Perry",
+    "age": 102,
+    "address": {
+        "street": "Little Tunnel",
+        "city": "Anthonybury",
+        "state": "South Dakota",
+        "zip": "08305"
+    },
+    "contact": {
+        "phone": "001-933-358-8677x586",
+        "servicePhone": "800207964"
+    },
+    "birthday": "1923-06-10",
+    "ip": "149.208.150.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto base with whom allow young body. Feeling various shoulder my ground probably bag. Common teacher suggest stuff strategy sort. Brother force then doctor amount room.",
+        "bio": "About good service language available will reduce. Vote present game.\nThere bank receive. Responsibility six whatever prove hospital evening evening. Himself debate follow them lay."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
