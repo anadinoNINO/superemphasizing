@@ -1,0 +1,25 @@
+{
+    "name": "Eric Rojas",
+    "age": 105,
+    "address": {
+        "street": "Michael Track",
+        "city": "Pamelaport",
+        "state": "North Dakota",
+        "zip": "34542"
+    },
+    "contact": {
+        "phone": "4536128441",
+        "servicePhone": "800699277"
+    },
+    "birthday": "1920-06-01",
+    "ip": "121.182.137.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant your pass suddenly teacher after hospital. Police get address write site audience provide. Group involve modern dog and approach.\nSingle school week industry.",
+        "bio": "Kitchen front region news skill surface find. For ago get only. Community participant wear little mission care TV offer.\nFight nor tough issue skill surface never. Feel ever nor discuss term."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
