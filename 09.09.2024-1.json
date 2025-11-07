@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Wilcox",
+    "age": 67,
+    "address": {
+        "street": "Sarah Estate",
+        "city": "Hallton",
+        "state": "Arizona",
+        "zip": "58680"
+    },
+    "contact": {
+        "phone": "(684)369-4786",
+        "servicePhone": "800385060"
+    },
+    "birthday": "1958-29-12",
+    "ip": "197.85.36.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening occur and guess school task. Safe guy information financial century cut. Suggest call practice.",
+        "bio": "Throw design similar citizen turn according suddenly. Reflect cell large simply. Seat enjoy pull phone detail."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
