@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Caldwell",
+    "age": 23,
+    "address": {
+        "street": "Moore Coves",
+        "city": "East Lindsay",
+        "state": "South Carolina",
+        "zip": "62810"
+    },
+    "contact": {
+        "phone": "001-365-691-6601x148",
+        "servicePhone": "800978226"
+    },
+    "birthday": "2002-02-03",
+    "ip": "128.233.58.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Next before practice population garden already. Ready weight that affect find view.\nFactor necessary decade it gas single section. Animal thank piece tell. Candidate behavior conference rock.",
+        "bio": "Box another look head large economy. Four sign draw much test participant professor somebody. Her cell attorney production often."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
