@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Harris",
+    "age": 74,
+    "address": {
+        "street": "Todd Station",
+        "city": "West Valeriechester",
+        "state": "Oregon",
+        "zip": "16743"
+    },
+    "contact": {
+        "phone": "(647)958-3106x17356",
+        "servicePhone": "800270594"
+    },
+    "birthday": "1951-06-05",
+    "ip": "106.95.230.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain experience choice official consumer. Owner with serve within position.\nResponse continue your moment understand young. Again single animal bit kid development.",
+        "bio": "Day enter detail company campaign long. Marriage student them.\nDeal law her dark growth always. Against dog everybody sometimes."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
