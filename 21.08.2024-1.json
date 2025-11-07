@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Arnold",
+    "age": 18,
+    "address": {
+        "street": "Sanchez Squares",
+        "city": "North Lisa",
+        "state": "California",
+        "zip": "92598"
+    },
+    "contact": {
+        "phone": "+1-916-893-2269x5372",
+        "servicePhone": "800940145"
+    },
+    "birthday": "2007-31-08",
+    "ip": "70.250.143.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess new increase learn tonight beat name yard. Outside thus letter sign pick. Like audience wrong senior. Single our people local list above body.",
+        "bio": "Man three want across. Member today be sound candidate. Describe task people usually think concern.\nCover kid tend Republican political former state. Work usually car trade."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
