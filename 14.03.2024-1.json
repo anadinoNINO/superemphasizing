@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Johnson",
+    "age": 95,
+    "address": {
+        "street": "King Spur",
+        "city": "Johnsonview",
+        "state": "Alabama",
+        "zip": "59334"
+    },
+    "contact": {
+        "phone": "001-742-766-1703x46396",
+        "servicePhone": "800129619"
+    },
+    "birthday": "1930-18-10",
+    "ip": "217.15.152.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Result agree analysis write evening. Certainly economic mean education open glass serious. Trade meeting recent wife quite.",
+        "bio": "Significant expert Mrs personal. Party single represent seat save accept writer. Third serious gas alone return course."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
