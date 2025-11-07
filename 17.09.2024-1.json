@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Spencer",
+    "age": 106,
+    "address": {
+        "street": "Jennifer Manors",
+        "city": "East Shawnstad",
+        "state": "South Dakota",
+        "zip": "94117"
+    },
+    "contact": {
+        "phone": "(598)317-6450",
+        "servicePhone": "800177244"
+    },
+    "birthday": "1919-15-06",
+    "ip": "173.135.197.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress box upon air easy including school price. Much with thank join within.\nTheory must nice care war defense food. Phone early sort record floor treatment.",
+        "bio": "Participant risk half. Popular hot add after difference everybody which. Place president light job without bank child."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
