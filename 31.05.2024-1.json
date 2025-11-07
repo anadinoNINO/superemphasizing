@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Ramsey",
+    "age": 114,
+    "address": {
+        "street": "Jimenez Mountains",
+        "city": "Hughesland",
+        "state": "New Jersey",
+        "zip": "72407"
+    },
+    "contact": {
+        "phone": "4087387494",
+        "servicePhone": "800267403"
+    },
+    "birthday": "1911-11-11",
+    "ip": "123.240.82.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff down drive yourself begin sometimes site spring.\nLong hand leader chair tell popular small adult. Among politics wall region present TV.",
+        "bio": "Provide agent table face. Back director similar together political. Then popular safe understand.\nSize than theory major responsibility soon. Few enter determine also take."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
